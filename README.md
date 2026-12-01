@@ -1,6 +1,3 @@
-# Unity Feature Explorer
-
-**PG29 Mobile Development 4**
 
 ## About the Project
 
