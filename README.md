@@ -4,7 +4,7 @@
 ## About the Project
 
 
-This project is to continue off where we left off in the ball tilting game and add one more feature into the game.
+This project is to continue off from a base ball tilting game and add one more feature into the game.
 
 
 ### What I did:
